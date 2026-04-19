@@ -1,0 +1,72 @@
+
+# =========================
+# SYSTEM FILES
+# =========================
+*.log
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-error.log*
+
+# =========================
+# ENVIRONMENT FILES
+# =========================
+.env
+.env.*
+!.env.example
+.phpactor.json
+.nvmrc
+
+# =========================
+# DEPENDENCIES
+# =========================
+/vendor
+/node_modules
+
+# =========================
+# LARAVEL STORAGE
+# =========================
+/storage/*.key
+/storage/logs/*
+/storage/pail
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*.php
+
+# =========================
+# PUBLIC GENERATED FILES
+# =========================
+/public/build
+/public/hot
+/public/storage
+
+# =========================
+# IDE / EDITORS
+# =========================
+/.vscode
+/.idea
+/.nova
+/.fleet
+/.zed
+/.phpunit.cache
+.phpunit.result.cache
+
+# =========================
+# COMPOSER / AUTH
+# =========================
+auth.json
+
+# =========================
+# LARAVEL DEV HELPERS
+# =========================
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+
+# =========================
+# OPTIONAL / DOCKER
+# =========================
+/docker-compose.override.yml
+# Keep public storage accessible (IMPORTANT)
+/storage/app/public/assets/

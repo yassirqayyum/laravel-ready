@@ -1,0 +1,15 @@
+@charset "UTF-8";
+
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+@import "remixicon/fonts/remixicon.css";
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+@import "simple-datatables/dist/style.css";
+@import "quill/dist/quill.snow.css";
+@import "quill/dist/quill.bubble.css";
+@import "choices.js/public/assets/styles/choices.min.css";
+@import "flatpickr/dist/flatpickr.min.css";
+@import "@phosphor-icons/web/light/style.css";
+@import "@phosphor-icons/web/regular/style.css";
+
+@import "../src-assets/css/main.css";

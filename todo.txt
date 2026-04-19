@@ -1,0 +1,19 @@
+1.  email integration
+2.  email layouts for email otp, and general email
+3.  applicant registration via email otp
+4.  reset password via email otp
+5.  db migration and models
+6.  filament resources
+7.  audits filters fixing
+8.  form wizard for applicant
+9.  applicant one curd operation for bio data
+10. reports layout
+11. home landing page
+12. dynamic criteria setup
+13 . merit list
+14. reports integration
+
+
+
+
+
